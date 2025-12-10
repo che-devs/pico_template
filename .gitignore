@@ -1,0 +1,27 @@
+# Python bytecode files
+*.pyc
+*.pyo
+*.pye
+__pycache__/
+
+# VS Code-specific files
+.vscode/
+*.code-workspace
+
+# Build and distribution directories
+build/
+dist/
+
+# Log and temporary files
+*.log
+*.tmp
+*.bak
+
+# MicroPython-specific artifacts
+*.uf2
+firmware.uf2
+
+# Environment and configuration files
+.env
+*.local
+.settings
