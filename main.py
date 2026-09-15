@@ -1,3 +1,12 @@
+################################################################################
+# Project: Pico Template
+# Projectnumber: 12023.00
+# Author: che
+# Last Modified: 2026-06-30
+# Version: 1.1
+# Description: Funny discription
+################################################################################
+
 from utils import TimeSlicer, Blink
 from template import Template
 
